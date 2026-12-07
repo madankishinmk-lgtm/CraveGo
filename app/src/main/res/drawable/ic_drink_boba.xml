@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <path android:fillColor="#EFEBE9" android:pathData="M0,0h100v100H0z"/>
+  <!-- Cup -->
+  <path android:fillColor="#D7CCC8" android:pathData="M30,30 L35,80 C35,83 38,85 41,85 L59,85 C62,85 65,83 65,80 L70,30 Z"/>
+  <!-- Milk Tea -->
+  <path android:fillColor="#A1887F" android:pathData="M32,35 L35,78 L65,78 L68,35 Z"/>
+  <!-- Straw -->
+  <path android:fillColor="#FF6D00" android:pathData="M48,15 L52,15 L52,80 L48,80 Z"/>
+</vector>
